@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Assignments</title>
+
+    <!-- Animate CSS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(90deg,#9a7867,#6e636e,#b6c6e1);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:40px 20px;
+        }
+
+        .container{
+            width:100%;
+            max-width:1200px;
+            text-align:center;
+        }
+
+        h1{
+            font-size:70px;
+            color:white;
+            margin-bottom:20px;
+        }
+
+        .card:hover{
+    background-color: rgb(70, 91, 130);
+    transform:scale(1.1);
+    
+}
+
+        .subtitle{
+            color:white;
+            margin-bottom:50px;
+            font-size:18px;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:220px;
+            background:#a27b8f;
+            border:2px solid #fff;
+            border-radius:20px;
+            overflow:hidden;
+            transition:0.4s;
+        }
+
+        
+        
+        .top{
+            padding:30px 20px;
+        }
+
+        .circle{
+            width:80px;
+            height:80px;
+            border-radius:50%;
+            background:#8eb0e6;
+            margin:0 auto 20px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:28px;
+        }
+
+        .top a{
+            text-decoration:none;
+            color:#6a4c7b;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .bottom{
+            background:#7f617e;
+            display:flex;
+            justify-content:space-around;
+            padding:18px;
+        }
+
+        .bottom a{
+            color:black;
+            font-size:30px;
+            transition:0.3s;
+        }
+
+        .bottom a:hover{
+            transform:scale(1.2);
+            color:#333;
+        }
+
+        .footer{
+            margin-top:50px;
+            color:white;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="animate__animated animate__bounceInDown">
+            CSS Assignments
+        </h1>
+
+        <p class="subtitle">
+            The following four assignments are compiled here within a single webpage
+        </p>
+
+        <div class="cards">
+
+            <!-- Card 1 -->
+            <div class="card">
+                <div class="top">
+                    <div class="circle">🎨</div>
+                    <a href="https://ramshamustafa768.github.io/-css-color-palette/" target="_blank">
+                        Colour Palette
+                    </a>
+                </div>
+                <div class="bottom">
+                    <a href="https://github.com/ramshamustafa768" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ramsha-mustafa-1aa6aa398/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <div class="top">
+                    <div class="circle">🛍️</div>
+                    <a href="https://ramshamustafa768.github.io/css-card/" target="_blank">
+                        Product Detail Card
+                    </a>
+                </div>
+                <div class="bottom">
+                    <a href="https://github.com/ramshamustafa768" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ramsha-mustafa-1aa6aa398/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <div class="top">
+                    <div class="circle">🔗</div>
+                    <a href="https://ramshamustafa768.github.io/css-form/" target="_blank">
+                        Login Signup
+                    </a>
+                </div>
+                <div class="bottom">
+                    <a href="https://github.com/ramshamustafa768" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ramsha-mustafa-1aa6aa398/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card">
+                <div class="top">
+                    <div class="circle">💻</div>
+                    <a href="https://ramshamustafa768.github.io/cdm-css/" target="_blank">
+                        MDN Page Flex
+                    </a>
+                </div>
+                <div class="bottom">
+                    <a href="https://github.com/ramshamustafa768" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ramsha-mustafa-1aa6aa398/" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Designed by RAMSHA MUSTAFA
+        </div>
+    </div>
+
+</body>
+</html>
